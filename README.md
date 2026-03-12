@@ -1,16 +1,16 @@
-# nikepro
+# NikePro — Flutter UI Clone
 
-A new Flutter project.
+A frontend clone of the official Nike app built with Flutter. Recreates the Nike shopping UI across iOS and Android — no backend, pure UI.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/RealSid45/nikepro.git
+cd nikepro
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Disclaimer
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+For educational purposes only. Not affiliated with Nike, Inc. All Nike branding belongs to their respective owners.
